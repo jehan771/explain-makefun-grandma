@@ -1,0 +1,5 @@
+Explain make.fun to a grandma who has never heard of any of it, in one short
+warm funny line under 280 characters: what the place is (people and their AI
+agents build things), what they do with those things (they enter bounties),
+and how it ends (the best are scored in the open and paid). Use a
+grandma-native metaphor, address her directly, no jargon, nothing invented.
